@@ -54,18 +54,25 @@ This integration uses the last 6 digits of the serial number.
 
 ## Sensors
 
-All supported models report temperature and humidity. All models except Wave Gen. 1 also report the battery level.
+Depending on your device model, Home Assistant provides the following sensors:
 
-The following table lists the additional sensors for each model. For each radon period, Home Assistant provides two sensors. One shows the average radon concentration over that period. The other shows the corresponding level (**Good**, **Fair**, or **Poor**).
+- Ambient noise (dBA)
+- Atmospheric pressure
+- Carbon dioxide (CO₂)
+- Humidity
+- Illuminance (% or lux)
+- Radon averages and levels (1 day, 7 days, 30 days, 1 year, or long term)
+- Temperature
+- Volatile organic compounds (VOCs)
 
-| Model | Additional sensors enabled by default | Sensors disabled by default |
-| --- | --- | --- |
-| Wave Gen. 1 | Illuminance (%), 1-day and long-term radon | None |
-| Wave Radon | Illuminance (%), 1-day and long-term radon | None |
-| Wave Mini | Illuminance (%), atmospheric pressure, volatile organic compounds (VOCs) | None |
-| Wave Plus | Illuminance (%), atmospheric pressure, VOCs, carbon dioxide (CO₂), 1-day and long-term radon | None |
-| Wave Enhance | Illuminance (lux), atmospheric pressure, VOCs, CO₂, ambient noise (dBA) | Connectivity mode |
-| Corentium Home 2 | 1-day and 1-year radon | 7-day and 30-day radon (both averages and levels), connectivity mode |
+The 7-day and 30-day radon sensors are disabled by default.
+
+### Diagnostic sensors
+
+- Battery level
+- Connectivity mode
+
+The connectivity mode sensor is disabled by default.
 
 ## Removing the integration
 
